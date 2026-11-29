@@ -26,3 +26,7 @@ __pycache__/
 
 # IDE settings
 .vscode/
+
+#firebase
+
+serviceAccountKey.json
